@@ -27,10 +27,12 @@ npm run build
 "sever-ui-kit": "github:dnm-emu/sever-ui-kit"
 ```
 
+Публичный пакет: https://github.com/dnm-emu/sever-ui-kit
+
 Стили библиотеки импортируются в `src/main.tsx`.
 
 ## Деплой
 
-Лендинг: ссылка будет добавлена после публикации.
-
-Storybook библиотеки: ссылка будет добавлена после публикации репозитория ui-kit.
+- Лендинг: https://dnm-emu.github.io/sever-landing/
+- Репозиторий: https://github.com/dnm-emu/sever-landing
+- Storybook библиотеки: https://dnm-emu.github.io/sever-ui-kit/
